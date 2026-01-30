@@ -89,28 +89,7 @@ Currently diving deep into **LangChain**, **AI Agents**, and **RAG systems**.
 
 ---
 
-## GitHub Stats
 
-<div align="center">
-  
-<img src="https://github-readme-stats.vercel.app/api?username=tolotolo10&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3B82F6&icon_color=3B82F6" alt="GitHub Stats" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tolotolo10&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3B82F6" alt="Top Languages" height="165"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=tolotolo10&theme=tokyonight&hide_border=true&background=0D1117&ring=3B82F6&fire=3B82F6&currStreakLabel=3B82F6" alt="GitHub Streak"/>
-
-</div>
-
----
-
-## Contribution Graph
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tolotolo10/tolotolo10/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tolotolo10/tolotolo10/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/tolotolo10/tolotolo10/output/github-snake.svg" />
-</picture>
-
-> 💡 *To enable the snake animation, add the [GitHub Snake](https://github.com/Platane/snk) action to your profile repo.*
 
 ---
 
