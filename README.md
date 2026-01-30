@@ -41,8 +41,7 @@ Currently diving deep into **LangChain**, **AI Agents**, and **RAG systems**.
 
 ## Tech Stack
 
-<details>
-<summary><b>Click to expand</b></summary>
+
 
 ### Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -76,7 +75,6 @@ Currently diving deep into **LangChain**, **AI Agents**, and **RAG systems**.
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
-</details>
 
 ---
 
