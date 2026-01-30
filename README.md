@@ -1,6 +1,6 @@
 <div align="center">
   
-# Hey there, I'm Mohd Aamir 👋
+# Hey there, I'm Mohd Aamir
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=3B82F6&center=true&vCenter=true&random=false&width=600&lines=ML+%2F+AI+Engineer;Building+Intelligent+Systems;LangChain+%7C+RAG+%7C+LLMs;Turning+Data+into+Impact)](https://git.io/typing-svg)
 
@@ -17,15 +17,15 @@
 
 ---
 
-## 🚀 About Me
+## About Me
 
 ```python
 class MohdAamir:
     def __init__(self):
-        self.role = "ML/AI Engineer"
-        self.location = "France 🇫🇷"
-        self.currently_learning = ["LangChain", "AI Agents", "MLOps"]
-        self.looking_for = "AI/ML/LLM Engineering roles"
+        self.role = "Data Scientist - ML/AI Engineer"
+        self.location = "France"
+        self.currently_learning = ["LangChain", "AI Agents", "MLOps", "Threat Detection"]
+        self.looking_for = "AI/ML Research & Engineering roles"
         
     def say_hi(self):
         print("Thanks for dropping by! Let's build something intelligent together.")
@@ -34,15 +34,12 @@ me = MohdAamir()
 me.say_hi()
 ```
 
-I'm an ML/AI Engineer with hands-on experience in **training**, **deploying**, and **integrating** ML models at scale. From time-series anomaly detection to diffusion models for real-time 3D generation, I've worked on projects that push the boundaries of what's possible with AI.
-
-Currently diving deep into **LangChain**, **AI Agents**, and **RAG systems** — building tools that don't just analyze data but actually *do things*.
-
-> 📫 **Open to opportunities** in AI/ML/LLM Engineering, Research, or Data Science roles.
+I'm an ML/AI Engineer with hands-on experience in **training**, **deploying**, and **integrating** ML models at scale. From time-series anomaly detection to diffusion models for real-time 3D generation, and experience in computer vision, NLP, and image processing.
+Currently diving deep into **LangChain**, **AI Agents**, and **RAG systems**.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <details>
 <summary><b>Click to expand</b></summary>
@@ -83,44 +80,18 @@ Currently diving deep into **LangChain**, **AI Agents**, and **RAG systems** —
 
 ---
 
-## 🔥 Featured Projects
 
-### 🤖 [Enterprise AI Assistant Platform](https://ai-assistant-platform-c0j0.onrender.com/web/)
-An end-to-end enterprise assistant combining **LangChain agents**, **tool/function calling**, and **RAG** for document QA, workflow automation, and external API integration. Built with FastAPI, Docker, and Kubernetes.
-
-`LangChain` `RAG` `Pinecone` `FastAPI` `Docker` `Kubernetes` `OpenAI API`
-
----
-
-### 📰 Detecting Prevent/Enable Event Relationships
-Compiled a **1.4M-sentence dataset** from 140K+ media articles. Built NLP pipeline with S-BERT and Ensemble Learning achieving **87% accuracy**.
-
-`NLP` `S-BERT` `Ensemble Learning` `Python`
-
----
-
-### 🔍 Context Misinformation Detection
-Multimodal misinformation classification using **S-BERT** + **ResNet** for feature extraction and CNN/MLP for classification. Improved accuracy by **9%** over baselines.
-
-`Multimodal ML` `S-BERT` `ResNet` `TensorFlow`
-
----
-
-## 💼 Experience Highlights
+## Experience Highlights
 
 | Role | Company | Duration |
 |------|---------|----------|
-| **Data Science Engineer** | EURECOM (Huawei & EU ADROIT6G) | Feb 2024 – Jul 2025 |
+| **Data Science Engineer** | EURECOM (Huawei & EU ADROIT6G) | Feb 2024 – Aug 2025 |
 | **Computer Vision Intern** | Huawei | Mar 2023 – Sep 2023 |
 
-**Key Achievements:**
-- 📈 Improved predictive F1-scores by **12%** over Huawei baselines with LSTM/TCN/Transformer models
-- ⚡ Reduced CNN inference time by **21%** through structured network pruning
-- 🤝 Collaborated with **15+ researchers** across European consortium
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
   
@@ -133,7 +104,7 @@ Multimodal misinformation classification using **S-BERT** + **ResNet** for featu
 
 ---
 
-## 🐍 Contribution Graph
+## Contribution Graph
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tolotolo10/tolotolo10/output/github-snake-dark.svg" />
@@ -147,15 +118,14 @@ Multimodal misinformation classification using **S-BERT** + **ResNet** for featu
 
 <div align="center">
   
-### 💬 Let's Connect!
+### Let's Connect..
 
-Whether you want to discuss AI, collaborate on a project, or just say hi — I'd love to hear from you!
+Whether you want to discuss AI, collaborate on a project, or just say hi..
 
 [![Email](https://img.shields.io/badge/astroaamir96@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:astroaamir96@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mohd-aamir-485b6b251)
 
 ---
 
-*"The best way to predict the future is to build it."*
 
 </div>
