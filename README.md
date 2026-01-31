@@ -27,8 +27,6 @@ class MohdAamir:
         self.currently_learning = ["LangChain", "AI Agents", "MLOps", "Threat Detection"]
         self.looking_for = "AI/ML Research & Engineering roles"
         
-    def say_hi(self):
-        print("Thanks for dropping by! Let's build something intelligent together.")
 
 me = MohdAamir()
 me.say_hi()
@@ -81,10 +79,10 @@ Currently diving deep into **LangChain**, **AI Agents**, and **RAG systems**.
 
 ## Experience Highlights
 
-| Role | Company | Duration |
-|------|---------|----------|
-| **Data Science Engineer** | EURECOM (Huawei & EU ADROIT6G) | Feb 2024 – Aug 2025 |
-| **Computer Vision Intern** | Huawei | Mar 2023 – Sep 2023 |
+| Role | Company | Location | Duration |
+|------|---------|----------|----------|
+| **Data Science Engineer** | EURECOM (Huawei & EU ADROIT6G) | Nice, France | Feb 2024 – Aug 2025 |
+| **Computer Vision Intern** | Huawei | Nice, France | Mar 2023 – Sep 2023 | 
 
 
 ---
