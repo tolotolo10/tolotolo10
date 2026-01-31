@@ -81,7 +81,7 @@ Currently diving deep into **LangChain**, **AI Agents**, and **RAG systems**.
 
 | Role | Company | Location | Duration |
 |------|---------|----------|----------|
-| **Data Science Engineer** | EURECOM (Huawei & EU ADROIT6G) | Nice, France | Feb 2024 – Aug 2025 |
+| **Data Scienctist** | EURECOM (Huawei & EU ADROIT6G) | Nice, France | Feb 2024 – Aug 2025 |
 | **Computer Vision Intern** | Huawei | Nice, France | Mar 2023 – Sep 2023 | 
 
 
